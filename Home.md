@@ -1,0 +1,12 @@
+Welcome to the RapidReact wiki!
+
+This is a collection of useful information we accumulate through the FRC 2022 season, rapid react!!!!!!! a hit game by the boyung company
+
+
+
+
+Documentation Links:
+- [C++ Phoenix Docs](https://store.ctr-electronics.com/content/api/cpp/html/_phoenix_8h_source.html)
+- [Resources From CTRE](https://docs.ctre-phoenix.com/en/stable/)
+- [WPI Resources](https://docs.wpilib.org/en/stable/index.html)
+- [WPI C++ Docs](https://first.wpi.edu/wpilib/allwpilib/docs/release/cpp/index.html)
