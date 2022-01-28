@@ -1,7 +1,7 @@
-## flywheels
+## Flywheels
 
 
-https://trickingrockstothink.com/blog_posts/2019/10/19/tuning_pid.html
+Source: https://trickingrockstothink.com/blog_posts/2019/10/19/tuning_pid.html
 
 - **Find F value**
    - Start at 1, keep changing values until RPM is within 10% of setpoint
